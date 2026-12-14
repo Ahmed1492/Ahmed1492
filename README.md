@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://ahmed-portfolio-zpiu.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=3B82F6&center=true&vCenter=true&width=650&lines=I+build+fast%2C+scalable+web+apps;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+MongoDB;Frontend+Developer+at+SustainGRC;10%2B+full-stack+projects+shipped" alt="Intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=3B82F6&center=true&vCenter=true&width=650&lines=I+build+fast%2C+scalable+web+apps;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+MongoDB;Full-Stack+Engineer+at+SustainGRC;10%2B+full-stack+projects+shipped" alt="Intro"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://ahmed-portfolio-zpiu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f4c75?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/ahmed-mohamed-8a8619259/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/ahmed-mohamed-ibrahim-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ahmed.m.14.092@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.facebook.com/profile.php?id=100026148681262"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </p>
@@ -25,7 +25,7 @@ Hi, I'm **Ahmed Mohamed**, a **Full-Stack Developer** based in **Cairo, Egypt**.
 
 I build **responsive, scalable** and **visually engaging** web applications end to end, from database design and REST APIs to clean, intuitive interfaces.
 
-- **Currently** — Frontend Developer at SustainGRC (London, Remote)
+- **Currently** — Full-Stack Engineer at SustainGRC (London, Remote)
 - **Shipped** — 10+ full-stack projects: booking, e-commerce, social, AI
 - **Strengths** — JWT auth, Stripe payments, webhooks, RBAC
 - **Education** — B.Sc. Computer Science, HTI
